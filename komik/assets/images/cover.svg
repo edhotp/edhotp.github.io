@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 470">
+  <defs>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.45" fill="#202019"/></pattern>
+    <pattern id="light-dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#fff6db"/></pattern>
+    <clipPath id="glass"><circle cx="330" cy="326" r="61"/></clipPath>
+  </defs>
+  <path fill="#ffce42" d="M0 0h620v470H0z"/>
+  <path fill="#fff6db" d="M0 0h226L0 182zM620 31v153l-117-61z"/>
+  <circle cx="330" cy="212" r="173" fill="#f79549" stroke="#202019" stroke-width="4"/>
+  <path fill="url(#light-dots)" d="M164 166a173 173 0 0 0 335 92q-177 46-335-92z"/>
+  <path fill="url(#dots)" opacity=".34" d="M0 163 212 0h56L0 235zm455-52L620 11v35l-141 87zM511 201l109-42v91z"/>
+  <g fill="#202019">
+    <path d="m0 72 106-39L0 81zm0 49 142-72L0 135zm37 112 92-99-78 102zM170 0l-38 62L184 0zm257 0-23 74L440 0zm68 75L608 0h-19zm32 114 93-57v10zM620 269l-85-14 85 23z"/>
+    <path d="m36 177 20-37-23 22-18-6 7 15-11 20zm432-95 10-16 7 10 16 2-17 8-7 15-5-13-15-1z" fill="#fff6db" stroke="#202019" stroke-width="3"/>
+  </g>
+  <g fill="none" stroke="#fff6db" stroke-width="4" stroke-linecap="round">
+    <path d="M95 103h30m-20 10h14m377 12h36m-44 10h22M265 67h38m-29 9h43"/>
+  </g>
+  <g stroke="#202019" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- A receding canopy under the sun. -->
+    <path fill="#91ac75" d="M0 305q26-45 63-31 16-39 49-20 16-38 60-27 21-31 62-4l47 48 53-32q47-40 81-9 36-32 58 8 38-18 59 12 53-15 88 17v203H0z"/>
+    <path fill="#335844" d="M0 274q47 40 136 71Q44 333 0 317zm620-78q-54 32-88 132 29-20 88-38z"/>
+    <path fill="#335844" d="M49 341Q9 306 6 268q66 5 78 54-5-45 22-62 32 34 19 75 13-27 46-28-1 35-31 55zm456-15q-6-44 26-64 25 25 16 56 19-32 53-24-10 42-49 57z"/>
+    <path fill="none" stroke="#fff6db" stroke-width="2.5" d="m545 321 36-16m-56 17 7-43m-419 43-7-43m-42 37-41-33"/>
+
+    <!-- Bimo: jacket, collar, ears, hair, and round glasses. -->
+    <path fill="#335844" d="M351 470l22-139q10-28 55-52l47-1q63 13 83 63l29 129z"/>
+    <path fill="#fff6db" d="m422 293 58-5 5 182h-75z"/>
+    <path fill="#bd774f" d="m431 253 43-3 5 41q-13 22-31 21-13-4-24-16z"/>
+    <path fill="#91ac75" d="m426 286-29 17-11 31 16-2-9 31 19 42 17-89zm50-4 28 14 17 34-17-1 12 31-31 48-5-84z"/>
+    <path fill="none" stroke="#91ac75" d="m524 383 19 87m-46-49 22-5"/>
+    <path fill="#eab07b" d="M393 202q-18-11-22 8-3 15 18 23 3 35 33 49 26 13 53-2 22-12 30-45 17-1 20-18 2-15-16-13l-1-26-29-35-61 7-23 24z"/>
+    <path fill="#d58a61" stroke="none" d="M396 227q7 31 36 44 31 14 61-19-9 37-44 36-35 2-53-33z"/>
+    <path fill="#202019" d="M391 211q-25-10-19-36-14-23 9-37 1-23 28-23 20-19 41-9 24-11 40 6 25-2 36 26 19 19 2 44 3 15-21 26 3-32-14-43-10 17-32 15l6-14q-15 15-39 12l7-21q-12 18-31 21l-5 30z"/>
+    <path fill="none" stroke="#62653d" stroke-width="3" d="M389 153q15-24 43-27m-34 25q7-12 22-17m55-10q23 3 32 23m-25-14 11 8"/>
+    <path fill="none" stroke-width="3" d="M405 191q11-8 22-2m36-3q12-7 23 1"/>
+    <ellipse cx="416" cy="211" rx="21" ry="22" fill="#fff6db" fill-opacity=".29"/>
+    <ellipse cx="472" cy="211" rx="23" ry="23" fill="#fff6db" fill-opacity=".29"/>
+    <path fill="none" d="M437 207q6-7 13 0m-55-1-13-3m113 1 17-3"/>
+    <path fill="#202019" stroke="none" d="M408 213q0-9 5-9t5 8q0 8-5 8t-5-7zm58-1q0-9 5-9t5 8q0 8-5 8t-5-7z"/>
+    <path fill="none" stroke-width="2.7" d="m446 218-5 12 7 1"/>
+    <path fill="#202019" stroke-width="3" d="M427 240q19 4 38-3-7 24-20 23-12 0-18-20z"/>
+    <path fill="#fff6db" stroke="none" d="M432 243q14 2 28-2l-3 6q-13 6-21 1z"/>
+    <path fill="none" stroke="#e3543e" stroke-width="2" d="m401 237 4-5m1 8 4-6m70 4 4-5m2 6 3-5"/>
+
+    <!-- Nara: field vest, swept hair and an open, excited smile. -->
+    <path fill="#314752" d="M77 470l15-92q6-39 49-59l56-15 88-5q71 15 90 60l21 111z"/>
+    <path fill="#a86747" d="m205 270 57-7 7 44q-3 23-29 30-25-3-41-23z"/>
+    <path fill="#bd7c51" d="M153 200q-26-11-29 10-2 25 31 28 8 28 32 45 26 18 58 13 42-4 63-47 20-7 21-26 0-14-18-13l-1-45-49-43-83 10-29 41z"/>
+    <path fill="#a36143" stroke="none" d="M154 228q26 35 62 47 53 17 86-27-13 39-48 45-44 12-73-18-20-17-27-47z"/>
+    <path fill="none" stroke-width="2.7" d="M135 213q10-5 16 10m163-3 7-3"/>
+    <path fill="#202019" d="M149 222q-13-10-18-27-26-17-16-49-11-22 9-47-2 18 13 20 9-33 47-42 29-22 76-13 36 4 55 31 34 10 44 38-18-10-26-7 26 23 13 45-6-14-21-19 5 33-14 59l-12-45q-25 17-46 9 10-6 16-17-31 23-66 16 10-5 17-17-27 19-57 22l-5 40z"/>
+    <path fill="none" stroke="#62653d" stroke-width="3" d="M151 146q24-42 79-46m-55 37q35-25 72-26m-68-17q20-14 44-16m37 51q31-16 57 3m-17-31q12 4 18 10m-188 47 6 19"/>
+    <path fill="none" stroke-width="4" d="M176 196q16-10 31-4m46-1q17-10 32-4"/>
+    <path fill="#fff6db" stroke-width="3.3" d="M172 215q14-17 29-12 9 2 16 12-13 16-31 13-11-1-14-13zm78-1q12-18 26-15 11 2 18 12-11 19-29 16-11-2-15-13z"/>
+    <ellipse cx="197" cy="215" rx="8" ry="11" fill="#202019" stroke="none"/>
+    <ellipse cx="273" cy="212" rx="8" ry="11" fill="#202019" stroke="none"/>
+    <path fill="#fff6db" stroke="none" d="M199 208a2.8 2.8 0 1 0 0 5.6 2.8 2.8 0 0 0 0-5.6zm76-3a2.8 2.8 0 1 0 0 5.6 2.8 2.8 0 0 0 0-5.6z"/>
+    <path fill="none" stroke-width="2.5" d="m233 214-6 18 10 1"/>
+    <path fill="#202019" stroke-width="3.5" d="M202 243q26 10 63-3-9 29-31 30-18 0-32-27z"/>
+    <path fill="#fff6db" stroke="none" d="M208 246q27 7 51-3l-5 7q-20 9-40 2z"/>
+    <path fill="#e3543e" stroke="none" d="M223 264q14-10 27-1-11 9-27 1z"/>
+    <path fill="none" stroke="#e3543e" stroke-width="2.4" d="m173 240 6-6m2 9 5-7m99 0 6-6m1 9 5-6"/>
+    <path fill="#91ac75" d="m195 304-45 13-14 40 12 11-27 102h107l-20-124zm71-6 35 6 28 33-6 29 32 104h-89l-16-125z"/>
+    <path fill="#617548" stroke-width="3" d="m147 394 58-5 5 42-60 8zm123-10 42-9 14 40-48 11z"/>
+    <path fill="none" stroke-width="2.6" d="m148 405 58-5m65-5 44-10m-113 67-35 4m-62-85-7 47m-2-22-9 35m161-68 14 92"/>
+    <path fill="#ffce42" d="M198 295q28 25 70 0l8 13q-4 17-38 29-24-5-46-26z"/>
+    <path fill="#f79549" d="m238 327-40 31-12-4 9-19 34-9 25 3 24 31-24-3-15-18z"/>
+    <path fill="#ffce42" d="m229 326 15-3 8 10-10 10-14-5z"/>
+    <path fill="none" stroke-width="2.4" d="m204 310 23 11m20-1 18-12"/>
+  </g>
+
+  <!-- The handle crosses in front of both jackets; the lens frames a leaf. -->
+  <g stroke="#202019" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#e3543e" stroke-width="5.5" d="m368 369 17-11 67 72q10 11 0 20l-5 5q-11 8-20-3z"/>
+    <path fill="none" stroke="#ffce42" stroke-width="4" d="m409 400 34 37"/>
+    <path fill="#bd7c51" stroke-width="4" d="M281 470q10-40 41-47l52-18q3-15 14-22 13-9 19 1 7-7 16 0 5 4 4 10 12-3 15 9 11 3 9 12-6 21-27 25l-26-2-71 32z"/>
+    <path fill="none" stroke-width="2.5" d="m406 385-13 15m33-6-12 15m28-6-12 14m-43-16q-1 9 8 14m-77 31 34-13"/>
+    <circle cx="330" cy="326" r="75" fill="#335844" stroke-width="6"/>
+    <circle cx="330" cy="326" r="67" fill="#ffce42" stroke-width="3"/>
+    <circle cx="330" cy="326" r="61" fill="#b9d1a2" stroke-width="3"/>
+    <g clip-path="url(#glass)">
+      <path fill="url(#dots)" opacity=".32" stroke="none" d="M257 334q69 26 139-22v81H259z"/>
+      <path fill="#335844" stroke-width="3.5" d="M298 352q-2-39 36-55l29-21-2 27q1 51-47 54z"/>
+      <path fill="#91ac75" stroke="none" d="M302 345q6-35 41-45l15-16q-6 28-28 44z"/>
+      <path fill="none" stroke-width="3" d="M282 372q35-21 70-76m-43 50 22-5m-8-12-2-15m13 7 13-4"/>
+      <path fill="#fff6db" opacity=".8" stroke="none" d="m271 326 53-67 15 3-67 84zm80-58 6 4-80 95-5-8z"/>
+      <path fill="#fff6db" stroke-width="2" d="m356 344 7 9 10 2-10 3-5 11-4-10-11-3 10-3z"/>
+    </g>
+    <path fill="none" stroke="#fff6db" stroke-width="3" d="M271 297q12-26 40-33m-49 63 2-10m100 69 11-8"/>
+  </g>
+  <g stroke="#202019" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#335844" d="M0 402q64-8 109 40Q54 368 17 350q91 1 122 95-10-35 16-72 41 36 25 97H0z"/>
+    <path fill="#91ac75" d="M0 441q46-14 100 19-11-29-3-55 42 17 60 65H0z"/>
+    <path fill="#335844" d="M472 470q4-77 50-88 8 31-10 66 44-75 108-91v113z"/>
+    <path fill="#91ac75" d="M522 470q44-56 98-59v59z"/>
+    <path fill="none" stroke="#fff6db" stroke-width="2.4" d="M6 412q43 5 74 28m-42-78q46 25 70 68m48-40q4 21-4 43m384 20q26-40 69-69m-118 72 22-53m45 57 52-33m-497-5 22 35"/>
+    <path fill="#ffce42" stroke-width="3" d="m61 337 4-15 6 12 15 4-14 4-5 15-5-14-13-3zm490-4 8-13 4 15 16 5-17 5-7 14-4-13-13-5z"/>
+  </g>
+  <path fill="none" stroke="#202019" stroke-width="3" d="m6 11 608-5 1 455-610 3z"/>
+</svg>

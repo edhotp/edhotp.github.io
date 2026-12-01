@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410">
+  <defs><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.35" fill="#202019"/></pattern></defs>
+  <path fill="#335844" d="M0 0h640v410H0z"/>
+  <path fill="#ffce42" d="M194 0h446v410H309L97 245z"/>
+  <path fill="#fff6db" d="M406 0h234L482 148z"/>
+  <path fill="url(#dots)" opacity=".33" d="M441 0h199L522 78zM640 314v96H426z"/>
+  <g stroke="#202019" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M15 49 188 13l82 52v298L16 405z" fill="#91ac75"/>
+    <path d="m188 13 82 52v298l-82-35z" fill="#335844"/>
+    <path d="m27 66 148-33v78L27 142zm0 88 148-29v79L27 233zm0 92 148-27v79L27 323z" fill="#dce1aa"/>
+    <path d="m52 91 98-21v25l-98 21zm0 92 98-20v25l-98 20zm0 90 98-17v24l-98 17z" fill="#fff6db" stroke-width="3"/>
+    <path d="m87 112 27-6m-27 93 27-5m-27 93 27-5" fill="none" stroke-width="6"/>
+    <path d="m199 269 153 30-56 83-145-36z" fill="#7e4836"/>
+    <path d="m151 323 48-54 153 30-56 59z" fill="#202019"/>
+    <path d="m179 312 26-67 118 26-21 77z" fill="#f79549" stroke-width="3.5"/>
+    <path d="m198 292 21-55 13 3 8-11 101 21-23 77z" fill="#fff6db" stroke-width="3.5"/>
+    <path d="m230 267 67 15m-71-3 33 8" fill="none" stroke="#ad613e" stroke-width="3"/>
+    <path d="m151 323 145 35v24l-145-36z" fill="#91ac75"/>
+    <!-- A loose portrait card drops toward its new drawer. -->
+    <path d="m338 91 158 18 2-22 77 9-2 22 17 2-19 193-258-27z" fill="#ad613e"/>
+    <path d="m327 80 157 17 3-22 77 8-2 22 17 2-19 192-258-27z" fill="#fff6db"/>
+    <path d="m501 86 43 5-1 9-44-4z" fill="#e3543e" stroke="none"/>
+    <path d="m346 106 208 22-13 122-208-22z" fill="#91ac75" stroke-width="3"/>
+    <path d="M339 215q48-14 121-87m-101 70q-9-25-3-43 26 12 33 25m86-35q26-7 51 9-12 19-44 10m-3 47q25-24 54-21-5 30-43 38" fill="#335844" stroke-width="3"/>
+    <g transform="rotate(6 448 173)" stroke-width="3.5">
+      <path d="M412 218q2-36 33-37 33 2 41 37l-6 12h-66z" fill="#75847b"/>
+      <path d="M419 158q-24 15-37-5-14-21 4-34 18-14 35 6l12 15zm56-27q25-25 43-6 18 20 1 37-15 14-37-1z" fill="#75847b"/>
+      <path d="M408 142q-8-20-18-10-8 9 6 18zm85 3q15-24 24-11 5 10-10 19z" fill="#f3c7a6" stroke="none"/>
+      <path d="M402 164q2-36 43-42 42-3 55 24 15 37-21 53-26 12-55-1-24-9-22-34z" fill="#a5aca0"/>
+      <path d="M433 164q0-5-4-5m43-1q-4 0-5 5m-24 28q8 6 16-1" fill="none"/>
+      <path d="M441 171q0-16 10-16t10 16q0 12-10 12t-10-12z" fill="#202019"/>
+    </g>
+    <path d="m339 244 73 8m-75 3 40 4m117 7 44 5" fill="none" stroke="#ad613e" stroke-width="3"/>
+    <path d="M396 308q-31 41-79 27l16 27-51-23 41-34-6 23q39 9 79-20z" fill="#e3543e" stroke-width="4"/>
+    <path d="m304 55 16 3 10-11-3 15 12 12-17-4-12 14 3-16zm275 266 13 6 11-11-4 14 13 7-15 2-6 15-3-15-14-3z" fill="#fff6db" stroke-width="3"/>
+  </g>
+  <path d="m6 8 628-2v397L6 405z" fill="none" stroke="#202019" stroke-width="3"/>
+</svg>

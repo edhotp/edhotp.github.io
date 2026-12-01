@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410">
+  <defs><pattern id="screen" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#202019"/></pattern></defs>
+  <path fill="#ffce42" d="M0 0h640v410H0z"/>
+  <path fill="#fff6db" d="M0 0h203L0 160zm640 16v152L540 92z"/>
+  <g stroke="#202019" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 340V130L193 34h255l172 96v210z" fill="#d9e3ad"/>
+    <path d="M193 34 85 146v180m363-292 106 112v180M193 34l22 110v181M448 34l-22 110v181M20 130l65 16 130-2h211l128 2 66-16M319 36v286" fill="none" stroke="#335844"/>
+    <path d="m31 237 56 10 128-17h211l128 17 64-10" fill="none" stroke="#91ac75" stroke-width="4"/>
+    <path d="m105 129 58-52m-35 47 26-23m288 82 44-23m-37 34 33-16m-241-62 42-47" fill="none" stroke="#fff6db"/>
+    <path d="M20 326q56-77 108-34 34-56 103-24 47-40 96 4 38-42 91 0 64-38 109 15 45-34 93 9v49H20z" fill="#91ac75"/>
+    <path d="m0 328 640-38v120H0z" fill="#ad613e"/>
+    <path d="m0 361 640-38v87H0z" fill="#7e4836"/>
+    <path d="m401 371 198-13m-544 32 169-10m277 15 101-6" fill="none" stroke="#cc8054" stroke-width="3"/>
+    <!-- A copper-clad atlas lies open across the greenhouse bench. -->
+    <path d="m120 286 75-83q87-31 160 1 77-37 148-24l48 95-172 53z" fill="#e3543e"/>
+    <path d="m120 286 259 42 172-53-4 18-169 55-258-43z" fill="#7e4836"/>
+    <path d="m135 278 67-74q83-31 153 0 60-33 137-23l43 84q-98-3-157 51-107-44-243-38z" fill="#fff6db"/>
+    <path d="m355 204 23 112m-220-59q88-9 174 19m74 15q48-34 103-34m-99-16q39-27 79-20m-79 32q42-27 88-26" fill="none" stroke="#ad613e" stroke-width="3"/>
+    <path d="M171 251q46-42 115-37 26 8 44 31-73-9-159 6z" fill="#d9e3ad" stroke-width="3"/>
+    <path d="M218 238q36-16 70-12m-84 23 70-12m15-3 19 3" fill="none" stroke="#335844" stroke-width="3"/>
+    <path d="m126 272 33 2-23 27-23-4zm407-20 23 11 1 24-19 6-1-20-15-8z" fill="#f79549" stroke-width="4"/>
+    <circle cx="130" cy="286" r="3" fill="#202019" stroke="none"/><circle cx="545" cy="275" r="3" fill="#202019" stroke="none"/>
+    <path d="m363 248 10-4 6 6 10-1 5 10 9 2 1 12 7 6-5 10 3 10-9 6-2 10-12 1-7 7-10-5-10 2-6-9-10-2-2-12-7-6 5-10-2-11 9-5 3-10z" fill="#ce824c" stroke-width="4"/>
+    <circle cx="373" cy="285" r="18" fill="#ffce42" stroke-width="4"/>
+    <path d="m364 295 7-16 14-6-5 16z" fill="#335844" stroke-width="2.5"/>
+    <!-- Seedlings overlap the bench and greenhouse panes. -->
+    <path d="M30 294h86l-13 65H45z" fill="#e3543e"/>
+    <path d="M26 282h94v20H26z" fill="#f79549"/>
+    <path d="M77 282q-6-50 13-84m-16 64q-10-22-33-36" fill="none" stroke="#335844"/>
+    <path d="M81 234q-9-33 35-49 6 42-35 49zM69 257q-38 2-47-39 39-2 47 39z" fill="#91ac75" stroke-width="4"/>
+    <path d="M543 310h75l-11 56h-54z" fill="#e3543e"/>
+    <path d="M537 296h87v18h-87z" fill="#f79549"/>
+    <path d="M579 294q-1-37-23-67m22 57q12-23 32-37" fill="none" stroke="#335844"/>
+    <path d="M570 255q-30 3-41-33 35-2 41 33zm11 27q1-35 39-47-1 41-39 47z" fill="#91ac75" stroke-width="4"/>
+    <path d="m309 164 5-14 5 15 14 5-14 4-5 15-5-14-14-5z" fill="#fff6db" stroke-width="3"/>
+  </g>
+  <path d="M0 410V366l176 44zm640-60v60H490z" fill="url(#screen)" opacity=".55"/>
+  <path d="m6 8 628-2v397L6 405z" fill="none" stroke="#202019" stroke-width="3"/>
+</svg>
