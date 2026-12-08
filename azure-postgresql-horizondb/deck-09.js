@@ -1,0 +1,42 @@
+S.push({t:T('HorizonDB AI','AI di HorizonDB'), h:function(){return '<div class="kicker">Azure HorizonDB</div><h2>'+L(T('AI-ready: functions, search and vector indexing in SQL','Siap AI: fungsi, pencarian, dan indeks vektor di SQL'))+'</h2>'+
+'<div class="grid g2"><div>'+
+card(T('azure_ai AI functions (v2.5.6+)','Fungsi AI azure_ai (v2.5.6+)'), ul([
+T('<code>ai.generate()</code> text / structured output · <code>ai.is_true()</code> · <code>ai.extract()</code> entities','<code>ai.generate()</code> teks / output terstruktur · <code>ai.is_true()</code> · <code>ai.extract()</code> entitas'),
+T('<code>ai.rank()</code> reranking · <code>ai.embed()</code> embeddings','<code>ai.rank()</code> reranking · <code>ai.embed()</code> embedding'),
+T('<code>ai.search()</code>: vector + BM25 keyword + optional semantic reranking over indexed tables','<code>ai.search()</code>: vektor + keyword BM25 + semantic reranking opsional pada tabel terindeks'),
+T('<b>AI Model Management (preview)</b> provisions gpt-5.4, text-embedding-3-small and Cohere-rerank-v4.0-fast, or bring your own Foundry models','<b>AI Model Management (preview)</b> menyediakan gpt-5.4, text-embedding-3-small, dan Cohere-rerank-v4.0-fast, atau bawa model Foundry Anda sendiri')],'xs'))+
+'<div class="card" style="margin-top:12px"><h3>'+L(T('Vector &amp; search stack','Stack vektor &amp; pencarian'))+'</h3>'+ul([
+T('<b>DiskANN</b> (recommended default): high recall/QPS, in-place inserts/updates, up to 16,000 dimensions, filtered vector + metadata queries, spherical quantization, halfvec','<b>DiskANN</b> (default yang disarankan): recall/QPS tinggi, insert/update in-place, hingga 16.000 dimensi, query vektor + metadata terfilter, spherical quantization, halfvec'),
+T('pgvector, full-text with pg_textsearch, hybrid search, semantic reranking, Apache AGE graph, durable AI pipelines, LangChain','pgvector, full-text dengan pg_textsearch, hybrid search, semantic reranking, graph Apache AGE, durable AI pipeline, LangChain')],'xs')+'</div>'+
+'</div><div class="code"><span class="c">-- Vector index</span>\n<span class="k">CREATE EXTENSION IF NOT EXISTS</span> pg_diskann <span class="k">CASCADE</span>;\n<span class="k">CREATE INDEX ON</span> docs\n  <span class="k">USING</span> diskann (emb vector_cosine_ops);\n\n<span class="c">-- AI functions in SQL</span>\n<span class="k">SELECT</span> ai.embed(<span class="s">\'default-embedding\'</span>,\n  <span class="s">\'reset my password\'</span>);\n\n<span class="k">SELECT</span> id, body <span class="k">FROM</span> docs\n<span class="k">ORDER BY</span> emb &lt;=&gt; <span class="s">:q</span> <span class="k">LIMIT</span> 5;</div></div>'+
+'<p style="margin-top:8px;font-size:13px;color:var(--muted)">'+L(T('Code is illustrative; check the AI functions article for exact signatures.','Kode bersifat ilustrasi; periksa artikel AI functions untuk signature yang tepat.'))+'</p>'+
+src([['AI functions',U.hzai],['DiskANN',U.hzdk],['HorizonDB docs',U.hzdoc]]);}});
+/* Limits & regions & price */
+S.push({t:T('Limits, regions & pricing','Batasan, region & harga'), h:function(){return '<div class="kicker">Azure HorizonDB</div><h2>'+L(T('Current limitations, regions and pricing model','Batasan saat ini, region, dan model harga'))+'</h2>'+
+'<div class="grid" style="grid-template-columns:1.1fr 1fr"><div>'+table([T('Not available today','Belum tersedia'),T('Alternative / note','Alternatif / catatan')],[
+[T('Cross-region readers','Reader lintas region'),T('Geo-redundant backup + restore to paired region','Backup geo-redundant + restore ke region pasangan')],
+[T('Read pools','Read pool'),T('One compute pool per cluster','Satu compute pool per cluster')],
+[T('CMK with geo-backup','CMK dengan geo-backup'),T('Choose one or the other','Pilih salah satu')],
+[T('Custom maintenance window','Jendela pemeliharaan kustom'),T('System-managed only','Hanya dikelola sistem')],
+[T('In-place major upgrade','Upgrade mayor in-place'),T('Version fixed at creation','Versi ditetapkan saat pembuatan')],
+[T('Built-in PgBouncer','PgBouncer bawaan'),T('Use an external pooler','Gunakan pooler eksternal')],
+[T('LTR, index tuning, VNet injection','LTR, index tuning, VNet injection'),T('35-day retention; Private Link supported','Retensi 35 hari; Private Link didukung')]
+])+'</div><div>'+
+card(T('Regions','Region'), '<p style="font-size:14.5px"><b>'+L(T('Americas','Amerika'))+':</b> Canada Central, Central US, East US, East US 2, South Central US, West US 2, West US 3<br><b>'+L(T('Europe','Eropa'))+':</b> Germany West Central, Sweden Central, West Europe<br><b>'+L(T('Asia Pacific','Asia Pasifik'))+':</b> Australia East, India South Central, <span class="hl">Indonesia Central</span>, Japan East, Korea Central</p>')+
+'<div class="card" style="margin-top:12px"><h3>'+L(T('Pricing model','Model harga'))+'</h3>'+ul([T('Provisioned compute (core hours)','Compute yang disediakan (core-hour)'),T('Used database storage (GB/month): pay only for what you use','Storage database terpakai (GB/bulan): bayar sesuai pemakaian'),T('Used backup storage for short-term retention','Storage backup terpakai untuk retensi jangka pendek')],'xs')+'</div>'+
+'</div></div>'+src([['What is Azure HorizonDB?',U.hzov]]);}});
+/* Section comparison */
+S.push(section('04', T('Flexible Server vs HorizonDB','Flexible Server vs HorizonDB'), T('Two managed PostgreSQL services with different architectures and trade-offs.','Dua layanan PostgreSQL terkelola dengan arsitektur dan trade-off yang berbeda.')));
+S.push({t:T('Side-by-side comparison','Perbandingan berdampingan'), h:function(){return '<div class="kicker">'+L(T('Comparison','Perbandingan'))+'</div><h2>'+L(T('Feature comparison','Perbandingan fitur'))+'</h2>'+
+'<div style="font-size:13.5px">'+table([T('Aspect','Aspek'),'PostgreSQL Flexible Server','Azure HorizonDB'],[
+[T('Architecture','Arsitektur'),T('VM + container; managed disks; WAL streamed to standby','VM + container; managed disk; WAL dialirkan ke standby'),T('Stateless compute; shared WAL + data storage; database-as-a-log','Compute stateless; WAL + data storage bersama; database-as-a-log')],
+[T('Storage','Storage'),T('Provisioned Premium SSD / SSD v2 up to 64 TiB, up to 80K IOPS; scale up only','Premium SSD / SSD v2 disediakan hingga 64 TiB, hingga 80K IOPS; hanya bisa naik'),T('Auto-grows, no size/IOPS to choose; pay for used GB','Tumbuh otomatis, tanpa memilih ukuran/IOPS; bayar GB terpakai')],
+[T('HA','HA'),T('One non-readable standby (zone-redundant or same-zone); 60–120 s failover','Satu standby tidak bisa dibaca (zone-redundant atau same-zone); failover 60–120 dtk'),T('Readable readers act as failover targets; ≥ 2 nodes, zone-redundant','Reader yang bisa dibaca menjadi target failover; ≥ 2 node, zone-redundant')],
+[T('Read scale','Skala baca'),T('Up to 5 async replicas per source (30 cascading); own storage copy','Hingga 5 replika async per sumber (30 cascading); salinan storage sendiri'),T('Up to 15 readers on shared storage, no data copy; ms-level lag','Hingga 15 reader di storage bersama, tanpa salin data; lag level milidetik')],
+[T('Write scale-out','Skala tulis'),T('Elastic clusters (Citus sharding)','Elastic cluster (sharding Citus)'),T('Single writer, scale up','Satu writer, scale up')],
+[T('Cross-region DR','DR lintas region'),T('Geo read replicas + geo-redundant backup','Geo read replica + backup geo-redundant'),T('Geo-redundant backup + restore','Backup geo-redundant + restore')],
+[T('Networking','Jaringan'),T('VNet integration, public + firewall, private endpoints','Integrasi VNet, publik + firewall, private endpoint'),T('Private endpoints, public + firewall','Private endpoint, publik + firewall')],
+[T('Ops','Operasional'),T('Custom maintenance window, in-place major upgrade, built-in PgBouncer, stop/start, Burstable','Jendela pemeliharaan kustom, upgrade mayor in-place, PgBouncer bawaan, stop/start, Burstable'),T('System-managed maintenance; version fixed at creation; external pooler','Pemeliharaan dikelola sistem; versi tetap sejak pembuatan; pooler eksternal')],
+[T('AI','AI'),T('pgvector, azure_ai, DiskANN','pgvector, azure_ai, DiskANN'),T('AI functions + ai.search, AI Model Management, DiskANN with filtering, Fabric mirroring','AI functions + ai.search, AI Model Management, DiskANN dengan filter, mirroring Fabric')]
+])+'</div>'+src([['Flexible Server overview',U.pgov],['HA',U.pgha],['Read replicas',U.pgrr],['HorizonDB overview',U.hzov]]);}});
+/* Decision guide */
