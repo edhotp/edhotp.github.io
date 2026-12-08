@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="description" content="Azure Databases, Azure Database for PostgreSQL flexible server and Azure HorizonDB: a bilingual (English / Bahasa Indonesia) technical deep dive based on Microsoft Learn.">
+<title>Azure Databases: PostgreSQL Flexible Server &amp; HorizonDB</title>
+<style>
+:root{
+--bg:#07111f; --bg2:#0b1d36; --panel:#0f2747; --panel2:#132f57; --line:#244a7a;
+--fg:#eaf2ff; --muted:#a9bddb; --accent:#3aa0ff; --accent2:#50e6ff; --ok:#5fd39a; --warn:#ffc65c; --bad:#ff7a7a;
+--violet:#a78bfa; --pg:#336791;
+}
+@media (prefers-color-scheme: light){ :root{ --bg:#07111f; } }
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;overflow:hidden}
+#viewport{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+#stage{width:1280px;height:720px;position:relative;transform-origin:center center;flex:none}
+.slide{position:absolute;inset:0;padding:56px 64px 64px;border-radius:14px;overflow:hidden;
+background:radial-gradient(1200px 600px at 100% 0%,rgba(58,160,255,.16),transparent 60%),radial-gradient(900px 500px at 0% 100%,rgba(80,230,255,.08),transparent 60%),linear-gradient(160deg,var(--bg2),var(--bg));
+box-shadow:0 20px 60px rgba(0,0,0,.5);opacity:0;visibility:hidden;transform:translateX(30px);transition:opacity .35s ease,transform .35s ease,visibility .35s}
+.slide.active{opacity:1;visibility:visible;transform:none}
+.slide.prev{transform:translateX(-30px)}
+.kicker{font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent2);font-weight:600;margin-block-end:8px}
+h1{font-size:54px;line-height:1.08;margin:0 0 18px;font-weight:700}
+h2{font-size:36px;line-height:1.15;margin:0 0 22px;font-weight:700}
+h3{font-size:20px;margin:0 0 8px;color:var(--accent2)}
+p{margin:0 0 10px;font-size:19px;line-height:1.45;color:var(--fg)}
+.lead{font-size:22px;color:var(--muted);max-width:980px}
+ul{margin:0;padding-inline-start:22px}
+li{font-size:18px;line-height:1.45;margin-block-end:7px}
+li::marker{color:var(--accent)}
+.small li,.small p{font-size:15.5px}
+.xs li,.xs p{font-size:14px}
+b,strong{color:#fff}
+.hl{color:var(--accent2);font-weight:600}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:linear-gradient(180deg,rgba(19,47,87,.9),rgba(15,39,71,.9));border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.card p,.card li{font-size:15.5px}
+.card h3{font-size:17px}
+.stat{font-size:40px;font-weight:700;color:var(--accent2);line-height:1}
+.statlbl{font-size:14px;color:var(--muted);margin-block-start:6px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{border-block-end:1px solid var(--line);padding:7px 10px;text-align:start;vertical-align:top}
+th{color:var(--accent2);font-weight:600;background:rgba(58,160,255,.08)}
+td:first-child{font-weight:600;color:#fff}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin-inline-end:6px}
+.tag.ok{color:var(--ok);border-color:rgba(95,211,154,.5)}.tag.warn{color:var(--warn);border-color:rgba(255,198,92,.5)}.tag.bad{color:var(--bad);border-color:rgba(255,122,122,.5)}
+.src{position:absolute;inset-inline-start:64px;inset-block-end:22px;font-size:12px;color:var(--muted);max-width:900px}
+.src a{color:var(--muted)}
+.code{font-family:Consolas,"Cascadia Code",Menlo,monospace;font-size:14px;background:#050c17;border:1px solid var(--line);border-radius:10px;padding:12px 14px;white-space:pre;color:#cfe3ff;line-height:1.45}
+.code .k{color:#7cc4ff}.code .c{color:#6f8bb0}.code .s{color:#9be59b}
+.section{display:flex;flex-direction:column;justify-content:center}
+.section .num{font-size:120px;font-weight:800;color:rgba(80,230,255,.18);line-height:1}
+.title-slide{display:flex;flex-direction:column;justify-content:center}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 12px;margin-inline-end:8px}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding-inline-start:44px;margin-block-end:12px}
+.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;inset-block-start:0;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#04101f;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px}
+svg text{font-family:"Segoe UI",system-ui,sans-serif}
+/* chrome */
+#bar{position:fixed;inset-inline:0;inset-block-start:0;height:4px;background:rgba(255,255,255,.06);z-index:20}
+#bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .3s}
+#hud{position:fixed;inset-inline-end:14px;inset-block-end:12px;display:flex;gap:8px;align-items:center;z-index:20}
+#hud button{background:rgba(15,39,71,.85);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:7px 11px;font-size:14px;cursor:pointer}
+#hud button:hover{border-color:var(--accent)}
+#hud button.on{background:var(--accent);color:#04101f;border-color:var(--accent);font-weight:700}
+#count{font-size:13px;color:var(--muted);min-width:60px;text-align:center}
+#help{position:fixed;inset-inline-start:14px;inset-block-end:14px;font-size:12px;color:var(--muted);z-index:20;opacity:.75}
+#overview{position:fixed;inset:0;background:rgba(3,8,16,.96);z-index:30;display:none;overflow:auto;padding:30px}
+#overview.show{display:block}
+#overview h2{font-size:22px;margin:0 0 16px}
+#ovgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+#ovgrid button{background:var(--panel);border:1px solid var(--line);border-radius:10px;color:var(--fg);text-align:start;padding:12px;cursor:pointer;font-size:14px;min-height:74px}
+#ovgrid button:hover{border-color:var(--accent2)}
+#ovgrid button span{display:block;color:var(--accent2);font-size:12px;margin-block-end:4px}
+@media print{
+html,body{overflow:visible;background:#fff}
+#viewport{position:static;display:block}
+#stage{transform:none!important;width:auto;height:auto}
+.slide{position:relative;opacity:1;visibility:visible;transform:none;width:1280px;height:720px;page-break-after:always;margin:0 auto}
+#hud,#bar,#help,#overview{display:none}
+}
+</style>
+</head>
+<body>
+<div id="bar"><i></i></div>
+<div id="viewport"><div id="stage"></div></div>
+<div id="hud">
+<button id="bEN" type="button" title="English">EN</button>
+<button id="bID" type="button" title="Bahasa Indonesia">ID</button>
+<button id="bPrev" type="button" title="Previous">&#8592;</button>
+<span id="count">1 / 1</span>
+<button id="bNext" type="button" title="Next">&#8594;</button>
+<button id="bOv" type="button" title="Overview (O)">&#9638;</button>
+<button id="bFs" type="button" title="Fullscreen (F)">&#9974;</button>
+</div>
+<div id="help"></div>
+<div id="overview"><h2 id="ovTitle"></h2><div id="ovgrid"></div></div>
+<script src="deck-01.js"></script>
+<script src="deck-02.js"></script>
+<script src="deck-03.js"></script>
+<script src="deck-04.js"></script>
+<script src="deck-05.js"></script>
+<script src="deck-06.js"></script>
+<script src="deck-07.js"></script>
+<script src="deck-08.js"></script>
+<script src="deck-09.js"></script>
+<script src="deck-10.js"></script>
+</body>
+</html>
